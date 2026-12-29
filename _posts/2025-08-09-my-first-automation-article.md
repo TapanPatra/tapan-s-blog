@@ -1,9 +1,15 @@
 ---
 layout: post
-title: "Building a Unified Test Automation Framework in C# – Web, Mobile and API"
-date: 2026-12-29
-categories: [Automation, Testing, CSharp, NUnit, Playwright, Selenium, Appium, API]
-tags: [Test Automation, Framework Design, CSharp, NUnit, Web Automation, Mobile Automation, API Testing, CI/CD]
+title: "Building a Unified C# Automation Framework"
+date: 2026-12-30
+categories:
+  - Automation
+  - CSharp
+tags:
+  - NUnit
+  - Playwright
+  - Selenium
+  - Appium
 ---
 
 # Building a Unified Test Automation Framework in C# – Web, Mobile and API
