@@ -1,73 +1,86 @@
+
 ---
-layout: default
-title: Home
+title: Engineering Knowledge Base
 nav_order: 1
 ---
 
+# Engineering Knowledge Base
 
-# 🧪 Testing Insights
+Welcome to my engineering knowledge base.
 
+This documentation covers practical engineering concepts,
+hands-on implementation, experiments, and learning resources.
 
-**Practical software testing knowledge — written as notes, not marketing.**
+## Technical Domains
 
+### 1. Test Automation Engineering
 
-Industry-tested explanations covering Testing, Automation, API testing, AVEVA systems, and career growth.
+Design and implement scalable automation frameworks.
 
+[Explore Automation](automation.md)
+
+Topics:
+- C# Automation Framework
+- NUnit
+- Playwright
+- Selenium
+- Appium
+- REST API Testing
+
+### 2. Software Engineering
+
+Learn programming languages and engineering principles.
+
+[Explore Software Engineering](software-engineering.md)
+
+Topics:
+- C#
+- Java
+- Python
+- SOLID Principles
+- Design Patterns
+
+### 3. DevOps and Cloud
+
+Build, deploy, automate and monitor applications.
+
+[Explore DevOps and Cloud](devops-cloud.md)
+
+Topics:
+- Git and GitHub
+- GitHub Actions
+- Azure DevOps
+- Docker
+- Kubernetes
+- Terraform
+
+### 4. AI Engineering
+
+Explore modern AI technologies and agentic development.
+
+[Explore AI Engineering](ai-engineering.md)
+
+Topics:
+- Prompt Engineering
+- AI Agents
+- Agentic Workflows
+- RAG
+- MCP
+
+### 5. API Engineering
+
+Learn API design, integration and distributed services.
+
+[Explore API Engineering](api-engineering.md)
+
+### 6. Software Architecture
+
+Understand architecture patterns and enterprise software design.
+
+[Explore Software Architecture](software-architecture.md)
 
 ---
 
+## Learning Philosophy
 
-## 📘 Learning Paths
-
-
-### Testing
-- Test cases & scenarios
-- SDLC / STLC
-- Defect lifecycle
-- Real project examples
-
-
-[Start Testing](manual-testing/what-is-testing)
-
-
----
-
-
-### 🤖 Automation Testing
-- Selenium fundamentals
-- Framework concepts
-- Why automation fails
-
-
----
-
-
-### 🔌 API Testing
-- REST basics
-- Postman usage
-- Common API defects
-
-
-[Learn API Testing](api-testing/introduction-to-api-testing)
-
-
----
-
-
-### 🏭 ERP & Enterprise Testing
-- ERP testing challenges
-- Integration testing
-- Data & workflow validation
-
-
----
-
-
-### 🎯 Career Growth
-[Career Roadmap for Testers](career/qa-career-roadmap)
-
-
----
-
-
-> These notes are written from 15+ years of QA experience, focusing on **how things work (and fail) in real projects**.
+Learn → Experiment → Build → Test → Automate → Document → Share
