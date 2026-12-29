@@ -1,9 +1,25 @@
-theme: just-the-docs
-title: tapan-s-blog
-description: Articles on Automation, Testing, DevOps and AI.
-url: "https://TapanPatra.github.io"
+
+title: "Engineering Journey"
+description: "Practical tutorials on Test Automation, Software Engineering, DevOps, Cloud and AI."
+
+url: "https://tapanpatra.github.io"
 baseurl: "/tapan-s-blog"
-author: Tapan Kumar Patra
+
+theme: just-the-docs
+
+author:
+  name: "Tapan Kumar Patra"
+
 just_the_docs:
   search_enabled: true
-nav_external_links: []
+  heading_anchors: true
+
+plugins:
+  - jekyll-seo-tag
+
+aux_links:
+  GitHub Repository: "https://github.com/TapanPatra/tapan-s-blog"
+
+nav_enabled: true
+
+color_scheme: light
