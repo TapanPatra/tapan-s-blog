@@ -8,7 +8,10 @@ My objective is to learn by building, experiment with modern engineering practic
 
 ## Technical Domains
 
-### 1. Test Automation Engineering
+### 1. Testing Fundamentals
+- How to test mobile apps
+
+### 2. Test Automation Engineering
 - C# Automation Framework
 - NUnit
 - Playwright
@@ -18,7 +21,7 @@ My objective is to learn by building, experiment with modern engineering practic
 - RestSharp and HttpClient
 - Framework Architecture and Design Patterns
 
-### 2. Software Engineering
+### 3. Software Engineering
 - C#
 - Java
 - Python
@@ -27,7 +30,7 @@ My objective is to learn by building, experiment with modern engineering practic
 - Design Patterns
 - Microservices and APIs
 
-### 3. DevOps and Cloud
+### 4. DevOps and Cloud
 - Git and GitHub
 - GitHub Actions
 - Azure DevOps
@@ -36,7 +39,7 @@ My objective is to learn by building, experiment with modern engineering practic
 - Terraform
 - CI/CD
 
-### 4. AI Engineering
+### 5. AI Engineering
 - Prompt Engineering
 - AI Agents
 - Agentic Workflows
